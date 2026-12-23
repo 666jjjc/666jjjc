@@ -1,16 +1,22 @@
-## Hi there 👋
+# 你好，我是 jj 👋
 
-<!--
-**666jjjc/666jjjc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+宁夏大学软件工程在读，前端开发方向。喜欢把想法做成能在手机上直接打开、点开就能用的东西。
 
-Here are some ideas to get you started:
+## 我做过的项目
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔥 GitHub 热门项目
+真实 GitHub Trending 数据的中文浏览空间：今日 / 本周 / 本月榜单、搜索、分类、收藏，点开项目先看中文概括——一句话看懂它是做什么的、适合谁、怎么上手，英文原文和数据放下面。
+- 上滑时顶部搜索与分类整块收起，底部导航收成贴底细横条只留图标，不挡内容、不变形
+- 数据每天自动刷新，拿不到核实数据就不编造增量
+
+### 🏥 康复治疗教改辅助平台
+Vue 3 + Element Plus 前端 + Spring Boot 后端的教学评阅系统，跑通学生提交 → AI 初评 → 教师复核 → 管理统计全流程。
+
+### 📝 机器学习自测题
+期末复习自测应用：选择 / 填空 / 判断即时判分、错题本、简答背诵卡片，进度自动保存。
+
+## 技术栈
+Vue 3 · Element Plus · JavaScript · Spring Boot
+
+## 正在学
+前端工程化、把 AI 工具接进真实产品流程
