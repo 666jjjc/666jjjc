@@ -1,22 +1,49 @@
-# 你好，我是 jj 👋
+# 你好，我是蒋佳诚 👋
 
-宁夏大学软件工程在读，前端开发方向。喜欢把想法做成能在手机上直接打开、点开就能用的东西。
+宁夏大学软件工程本科在读（2023.09 - 2027.06），方向是 **Java 后端 + AI Agent 应用开发**。
 
-## 我做过的项目
+## 关于我
 
-### 🔥 GitHub 热门项目
-真实 GitHub Trending 数据的中文浏览空间：今日 / 本周 / 本月榜单、搜索、分类、收藏，点开项目先看中文概括——一句话看懂它是做什么的、适合谁、怎么上手，英文原文和数据放下面。
-- 上滑时顶部搜索与分类整块收起，底部导航收成贴底细横条只留图标，不挡内容、不变形
-- 数据每天自动刷新，拿不到核实数据就不编造增量
-
-### 🏥 康复治疗教改辅助平台
-Vue 3 + Element Plus 前端 + Spring Boot 后端的教学评阅系统，跑通学生提交 → AI 初评 → 教师复核 → 管理统计全流程。
-
-### 📝 机器学习自测题
-期末复习自测应用：选择 / 填空 / 判断即时判分、错题本、简答背诵卡片，进度自动保存。
+- 软件工程专业本科在读，正在准备 Java 后端 / AI Agent 应用开发方向的实习
+- 主要用 Java 和 Spring Boot 做后端，关注权限与数据、文档检索、工具调用和多轮对话
+- 正在参与 Agent 与 Java 开源项目，向 AgentScope、Spring AI、LangChain4j 等仓库提交 PR
 
 ## 技术栈
-Vue 3 · Element Plus · JavaScript · Spring Boot
 
-## 正在学
-前端工程化、把 AI 工具接进真实产品流程
+- **语言**：Java 21
+- **后端**：Spring Boot、MyBatis-Plus、Spring Data JPA、Maven
+- **AI / Agent**：Spring AI、工具调用（Tool Calling）、BM25 检索、OpenAI 兼容接口
+- **数据与中间件**：MySQL、Redis、RabbitMQ、MinIO
+- **工程与前端**：Docker、Git、Vue 3、Element Plus
+
+## 代表项目
+
+| 项目 | 简介 | 技术栈 |
+| --- | --- | --- |
+| [doc-kb-agent](https://github.com/666jjjc/doc-kb-agent) | 文档知识库 Agent。上传 PDF、Word、Markdown 或纯文本后提问，系统检索原文并调用工具，回答附带文档名、位置和原文摘录；知识库没有依据时会说明找不到。支持多轮会话，并记录每轮的工具调用轨迹。 | Java 21、Spring Boot、BM25、MySQL、Redis |
+| [device-management-system](https://github.com/666jjjc/device-management-system) | 设备管理系统。按学院、专业、班级管理设备台账和维修工单，包含按钮级权限、按角色划分的数据权限和操作审计。AI 设备助手通过 Spring AI 的工具调用查询库中的真实设备数据。 | Java 21、Spring Boot、Spring AI、MyBatis-Plus、MySQL、Redis、MinIO、Vue 3 |
+| [rehab-teaching-platform](https://github.com/666jjjc/rehab-teaching-platform) | 康复治疗教改辅助平台。覆盖作业发布、学生提交和评阅：AI 初评经 RabbitMQ 异步执行，再由教师终评。支持管理员、教师、学生三种角色。 | Java 21、Spring Boot、Spring Data JPA、MySQL、Redis、RabbitMQ、MinIO、Vue 3 |
+
+## 开源贡献
+
+以下 PR 已提交到上游仓库，目前都在等待维护者审核，尚未合并。
+
+| 项目 | PR | 内容 |
+| --- | --- | --- |
+| [agentscope-ai/agentscope-java](https://github.com/agentscope-ai/agentscope-java) | [#5198](https://github.com/agentscope-ai/agentscope-java/pull/5198) | 完善链路追踪的 GenAI provider、可选消息事件和 tracer 注入 |
+| [agentscope-ai/agentscope-java](https://github.com/agentscope-ai/agentscope-java) | [#5214](https://github.com/agentscope-ai/agentscope-java/pull/5214) | 修复 harness 文件系统读取抛异常时的回退处理 |
+| [agentscope-ai/agentscope](https://github.com/agentscope-ai/agentscope) | [#5125](https://github.com/agentscope-ai/agentscope/pull/5125) | 修复 OpenAI Formatter 拼接续接的工具结果文本块时误插入换行 |
+| [spring-projects/spring-ai](https://github.com/spring-projects/spring-ai) | [#7704](https://github.com/spring-projects/spring-ai/pull/7704) | 修复 Prompt Engineering Patterns 文档中损坏的图片引用 |
+| [langchain4j/langchain4j-community](https://github.com/langchain4j/langchain4j-community) | [#1006](https://github.com/langchain4j/langchain4j-community/pull/1006) | 为百度千帆补齐流式场景下的部分 tool calls 支持 |
+| [langchain4j/langchain4j-community](https://github.com/langchain4j/langchain4j-community) | [#1008](https://github.com/langchain4j/langchain4j-community/pull/1008) | 为 Xinference 新增语音转文字和文字转语音模型支持 |
+| [dromara/Sa-Token](https://github.com/dromara/Sa-Token) | [#1024](https://github.com/dromara/Sa-Token/pull/1024) | 修复 `searchList` 反序时修改入参列表的问题，兼容不可变列表 |
+| [dromara/Sa-Token](https://github.com/dromara/Sa-Token) | [#1025](https://github.com/dromara/Sa-Token/pull/1025) | 修复 `joinParam` 未把查询参数拼在 `#fragment` 之前的问题 |
+| [dromara/Sa-Token](https://github.com/dromara/Sa-Token) | [#1026](https://github.com/dromara/Sa-Token/pull/1026) | 修复 `spliceTwoUrl` 拼接路径时斜杠数量不规范的问题 |
+| [dromara/Sa-Token](https://github.com/dromara/Sa-Token) | [#1027](https://github.com/dromara/Sa-Token/pull/1027) | 修复 `getRandomNumber` 在大区间时的 int 溢出 |
+| [chinabugotech/hutool](https://github.com/chinabugotech/hutool) | [#4491](https://github.com/chinabugotech/hutool/pull/4491) | 修复 `NumberUtil.divisor` / `multiple` 对负数和 0 的处理 |
+| [chinabugotech/hutool](https://github.com/chinabugotech/hutool) | [#4497](https://github.com/chinabugotech/hutool/pull/4497) | 修复 `DesensitizedUtil.passport` / `creditCode` 遇到短输入时未脱敏 |
+
+## 正在关注
+
+- AI Agent 应用开发：工具调用、检索增强和多轮对话
+- Java 后端工程：权限、数据访问和常见中间件
