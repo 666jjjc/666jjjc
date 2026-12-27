@@ -47,6 +47,7 @@
 | [chinabugotech/hutool](https://github.com/chinabugotech/hutool) | [#4504](https://github.com/chinabugotech/hutool/pull/4504) | 修复 `Version` 数字段超过 int 范围后比较错误的问题 |
 | [chinabugotech/hutool](https://github.com/chinabugotech/hutool) | [#4506](https://github.com/chinabugotech/hutool/pull/4506) | 修复 `RadixUtil.decode` 超过 `Long.MAX_VALUE` 时静默溢出的问题 |
 | [chinabugotech/hutool](https://github.com/chinabugotech/hutool) | [#4509](https://github.com/chinabugotech/hutool/pull/4509) | 修复 `PageUtil` 在大页码下 `start`/`end` 整数溢出为负数的问题 |
+| [agents-flex/agents-flex](https://github.com/agents-flex/agents-flex) | [#131](https://github.com/agents-flex/agents-flex/pull/131) | 修复 `DefaultRerankModel.rerank` 修改不可变入参列表及部分重排结果空指针问题 |
 
 ## 正在关注
 
