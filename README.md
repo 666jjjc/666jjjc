@@ -33,7 +33,9 @@
 | [agents-flex/agents-flex](https://github.com/agents-flex/agents-flex) | [#131](https://github.com/agents-flex/agents-flex/pull/131) | 修复 `DefaultRerankModel.rerank` 修改不可变入参列表及部分重排结果空指针问题 |
 | [chinabugotech/hutool](https://github.com/chinabugotech/hutool) | [#4491](https://github.com/chinabugotech/hutool/pull/4491) | 修复 `NumberUtil.divisor` / `multiple` 对负数和 0 的处理 |
 | [chinabugotech/hutool](https://github.com/chinabugotech/hutool) | [#4497](https://github.com/chinabugotech/hutool/pull/4497) | 修复 `DesensitizedUtil.passport` / `creditCode` 遇到短输入时未脱敏 |
+| [chinabugotech/hutool](https://github.com/chinabugotech/hutool) | [#4502](https://github.com/chinabugotech/hutool/pull/4502) | 修复 `Morse.encode` 处理增补平面字符时错位并丢失后续字符的问题 |
 | [chinabugotech/hutool](https://github.com/chinabugotech/hutool) | [#4504](https://github.com/chinabugotech/hutool/pull/4504) | 修复 `Version` 数字段超过 int 范围后比较错误的问题 |
+| [chinabugotech/hutool](https://github.com/chinabugotech/hutool) | [#4506](https://github.com/chinabugotech/hutool/pull/4506) | 修复 `RadixUtil.decode` 超过 `Long.MAX_VALUE` 时静默溢出的问题 |
 
 ### 待审核 PR
 
@@ -51,8 +53,6 @@
 | [dromara/Sa-Token](https://github.com/dromara/Sa-Token) | [#1025](https://github.com/dromara/Sa-Token/pull/1025) | 修复 `joinParam` 未把查询参数拼在 `#fragment` 之前的问题 |
 | [dromara/Sa-Token](https://github.com/dromara/Sa-Token) | [#1026](https://github.com/dromara/Sa-Token/pull/1026) | 修复 `spliceTwoUrl` 拼接路径时斜杠数量不规范的问题 |
 | [dromara/Sa-Token](https://github.com/dromara/Sa-Token) | [#1027](https://github.com/dromara/Sa-Token/pull/1027) | 修复 `getRandomNumber` 在大区间时的 int 溢出 |
-| [chinabugotech/hutool](https://github.com/chinabugotech/hutool) | [#4502](https://github.com/chinabugotech/hutool/pull/4502) | 修复 `Morse.encode` 处理增补平面字符时错位并丢失后续字符的问题 |
-| [chinabugotech/hutool](https://github.com/chinabugotech/hutool) | [#4506](https://github.com/chinabugotech/hutool/pull/4506) | 修复 `RadixUtil.decode` 超过 `Long.MAX_VALUE` 时静默溢出的问题 |
 | [chinabugotech/hutool](https://github.com/chinabugotech/hutool) | [#4509](https://github.com/chinabugotech/hutool/pull/4509) | 修复 `PageUtil` 在大页码下 `start`/`end` 整数溢出为负数的问题 |
 
 ## 正在关注
