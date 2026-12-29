@@ -46,6 +46,7 @@
 | [agentscope-ai/agentscope-java](https://github.com/agentscope-ai/agentscope-java) | [#5198](https://github.com/agentscope-ai/agentscope-java/pull/5198) | 完善链路追踪的 GenAI provider、可选消息事件和 tracer 注入 |
 | [agentscope-ai/agentscope-java](https://github.com/agentscope-ai/agentscope-java) | [#5214](https://github.com/agentscope-ai/agentscope-java/pull/5214) | 修复 harness 文件系统读取抛异常时的回退处理 |
 | [agentscope-ai/agentscope](https://github.com/agentscope-ai/agentscope) | [#5125](https://github.com/agentscope-ai/agentscope/pull/5125) | 修复 OpenAI Formatter 拼接续接的工具结果文本块时误插入换行 |
+| [agentscope-ai/agentscope](https://github.com/agentscope-ai/agentscope) | [#5243](https://github.com/agentscope-ai/agentscope/pull/5243) | 修复结构化输出后的下一次普通回复仍携带上一轮结构化输出提示的问题 |
 | [spring-projects/spring-ai](https://github.com/spring-projects/spring-ai) | [#7704](https://github.com/spring-projects/spring-ai/pull/7704) | 修复 Prompt Engineering Patterns 文档中损坏的图片引用 |
 | [langchain4j/langchain4j-community](https://github.com/langchain4j/langchain4j-community) | [#1006](https://github.com/langchain4j/langchain4j-community/pull/1006) | 为百度千帆补齐流式场景下的部分 tool calls 支持 |
 | [langchain4j/langchain4j-community](https://github.com/langchain4j/langchain4j-community) | [#1008](https://github.com/langchain4j/langchain4j-community/pull/1008) | 为 Xinference 新增语音转文字和文字转语音模型支持 |
