@@ -50,7 +50,6 @@
 | [dromara/Sa-Token](https://github.com/dromara/Sa-Token) | [#1025](https://github.com/dromara/Sa-Token/pull/1025) | 修复 `joinParam` 未把查询参数拼在 `#fragment` 之前的问题 |
 | [dromara/Sa-Token](https://github.com/dromara/Sa-Token) | [#1026](https://github.com/dromara/Sa-Token/pull/1026) | 修复 `spliceTwoUrl` 拼接路径时斜杠数量不规范的问题 |
 | [dromara/Sa-Token](https://github.com/dromara/Sa-Token) | [#1027](https://github.com/dromara/Sa-Token/pull/1027) | 修复 `getRandomNumber` 在大区间时的 int 溢出 |
-| [chinabugotech/hutool](https://github.com/chinabugotech/hutool) | [#4500](https://github.com/chinabugotech/hutool/pull/4500) | 修复 `CoordinateUtil` 对国外坐标也做 GCJ-02 偏移的问题 |
 | [chinabugotech/hutool](https://github.com/chinabugotech/hutool) | [#4502](https://github.com/chinabugotech/hutool/pull/4502) | 修复 `Morse.encode` 处理增补平面字符时错位并丢失后续字符的问题 |
 | [chinabugotech/hutool](https://github.com/chinabugotech/hutool) | [#4504](https://github.com/chinabugotech/hutool/pull/4504) | 修复 `Version` 数字段超过 int 范围后比较错误的问题 |
 | [chinabugotech/hutool](https://github.com/chinabugotech/hutool) | [#4506](https://github.com/chinabugotech/hutool/pull/4506) | 修复 `RadixUtil.decode` 超过 `Long.MAX_VALUE` 时静默溢出的问题 |
