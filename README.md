@@ -55,6 +55,7 @@
 | [dromara/Sa-Token](https://github.com/dromara/Sa-Token) | [#1025](https://github.com/dromara/Sa-Token/pull/1025) | 修复 `joinParam` 未把查询参数拼在 `#fragment` 之前的问题 |
 | [dromara/Sa-Token](https://github.com/dromara/Sa-Token) | [#1026](https://github.com/dromara/Sa-Token/pull/1026) | 修复 `spliceTwoUrl` 拼接路径时斜杠数量不规范的问题 |
 | [dromara/Sa-Token](https://github.com/dromara/Sa-Token) | [#1027](https://github.com/dromara/Sa-Token/pull/1027) | 修复 `getRandomNumber` 在大区间时的 int 溢出 |
+| [chinabugotech/hutool](https://github.com/chinabugotech/hutool) | [#4530](https://github.com/chinabugotech/hutool/pull/4530) | 修复 `MetaUtil` 表名含 `_` 或 `%` 时误匹配其他表的问题 |
 
 ## 正在关注
 
