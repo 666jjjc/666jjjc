@@ -58,6 +58,7 @@
 | [dromara/Sa-Token](https://github.com/dromara/Sa-Token) | [#1027](https://github.com/dromara/Sa-Token/pull/1027) | 修复 `getRandomNumber` 在大区间时的 int 溢出 |
 | [chinabugotech/hutool](https://github.com/chinabugotech/hutool) | [#4530](https://github.com/chinabugotech/hutool/pull/4530) | 修复 `MetaUtil` 表名含 `_` 或 `%` 时误匹配其他表的问题 |
 | [chinabugotech/hutool](https://github.com/chinabugotech/hutool) | [#4536](https://github.com/chinabugotech/hutool/pull/4536) | 修复 `IndexedComparator` 两个元素都不在索引中时 `compare` 恒返回 1、违反 Comparator 契约的问题 |
+| [alibaba/spring-ai-alibaba](https://github.com/alibaba/spring-ai-alibaba) | [#5461](https://github.com/alibaba/spring-ai-alibaba/pull/5461) | Store 文本搜索与默认 locale 解耦（土耳其语 locale 下漏匹配） |
 
 ## 正在关注
 
